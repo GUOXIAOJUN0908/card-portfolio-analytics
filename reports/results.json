@@ -1,0 +1,210 @@
+{
+  "as_of": "2026-09",
+  "kpis": {
+    "Open cards": {
+      "year_ago": 12278.0,
+      "latest": 13149.0
+    },
+    "Active rate": {
+      "year_ago": 0.787506,
+      "latest": 0.781276
+    },
+    "Monthly spend": {
+      "year_ago": 13827731.773333,
+      "latest": 14296702.503333
+    },
+    "Spend per active card": {
+      "year_ago": 1438.527022,
+      "latest": 1398.166806
+    },
+    "Revolve rate": {
+      "year_ago": 0.294511,
+      "latest": 0.301772
+    },
+    "30+ days past due": {
+      "year_ago": 0.018896,
+      "latest": 0.021446
+    },
+    "Monthly attrition": {
+      "year_ago": 0.005796,
+      "latest": 0.007419
+    },
+    "Contribution, last 12 months": {
+      "year_ago": 5235283.633452,
+      "latest": 5625005.158607
+    }
+  },
+  "segments": {
+    "Revolver": {
+      "cards": 3779,
+      "margin_sgd": 5035441.308364,
+      "spend_sgd": 40866947.26,
+      "interest_sgd": 5040103.08,
+      "card_share": 0.289778,
+      "margin_share": 0.826833,
+      "margin_per_card": 1332.479838
+    },
+    "Transactor": {
+      "cards": 6508,
+      "margin_sgd": 808864.461174,
+      "spend_sgd": 119992644.01,
+      "interest_sgd": 16891.86,
+      "card_share": 0.499041,
+      "margin_share": 0.132818,
+      "margin_per_card": 124.287717
+    },
+    "Occasional": {
+      "cards": 1333,
+      "margin_sgd": 188064.332725,
+      "spend_sgd": 1356112.24,
+      "interest_sgd": 412.65,
+      "card_share": 0.102216,
+      "margin_share": 0.030881,
+      "margin_per_card": 141.08352
+    },
+    "Inactive": {
+      "cards": 415,
+      "margin_sgd": 31727.759967,
+      "spend_sgd": 0.0,
+      "interest_sgd": 35.41,
+      "card_share": 0.031823,
+      "margin_share": 0.00521,
+      "margin_per_card": 76.452434
+    },
+    "New (under 6 months)": {
+      "cards": 1006,
+      "margin_sgd": 25935.623379,
+      "spend_sgd": 3177653.63,
+      "interest_sgd": 21707.48,
+      "card_share": 0.077141,
+      "margin_share": 0.004259,
+      "margin_per_card": 25.780938
+    }
+  },
+  "activation": {
+    "digital_with_offer": 0.813559,
+    "digital_paused": 0.453826,
+    "other_channels": 0.750725
+  },
+  "rewards_change": {
+    "CASHBACK": {
+      "before": 0.006023,
+      "after": 0.006784,
+      "ratio": 1.12619
+    },
+    "MILES": {
+      "before": 0.006322,
+      "after": 0.011585,
+      "ratio": 1.832618
+    },
+    "REWARDS": {
+      "before": 0.00594,
+      "after": 0.00676,
+      "ratio": 1.138006
+    }
+  },
+  "everyday": {
+    "flagged": 205,
+    "extra_spend_sgd": 1432599.605991,
+    "extra_margin_sgd": 11460.796848
+  },
+  "vintage": {
+    "Balance transfer promotion": {
+      "1": 0.033473,
+      "2": 0.046025,
+      "3": 0.062762,
+      "4": 0.07113,
+      "5": 0.09205,
+      "6": 0.146444,
+      "7": 0.192469,
+      "8": 0.238494,
+      "9": 0.284519
+    },
+    "Other new cards": {
+      "1": 0.009295,
+      "2": 0.015492,
+      "3": 0.023238,
+      "4": 0.030984,
+      "5": 0.039504,
+      "6": 0.048799,
+      "7": 0.053447,
+      "8": 0.056545,
+      "9": 0.061193
+    }
+  },
+  "model": {
+    "Gradient boosting": {
+      "auc": 0.76517,
+      "avg_precision": 0.088704,
+      "capture_10": 0.398601,
+      "capture_20": 0.58042
+    },
+    "Logistic regression": {
+      "auc": 0.720643,
+      "avg_precision": 0.058678,
+      "capture_10": 0.300699,
+      "capture_20": 0.5
+    }
+  },
+  "drivers": {
+    "txns_3m": 0.084981,
+    "log_spend_12m": 0.0493,
+    "utilisation": 0.037637,
+    "spend_trend": 0.02004,
+    "log_spend_3m": 0.009286,
+    "revolving_months_6m": 0.005952
+  },
+  "targeting_test": {
+    "Expected value rule": {
+      "cards": 249,
+      "offer_cost": 9960.0,
+      "expected_value": 14597.360585,
+      "closers_reached": 13,
+      "value_kept": 32845.946692,
+      "net_value": 22885.946692
+    },
+    "Highest risk, same number": {
+      "cards": 249,
+      "offer_cost": 9960.0,
+      "expected_value": -3048.282175,
+      "closers_reached": 33,
+      "value_kept": 5966.544925,
+      "net_value": -3993.455075
+    },
+    "Random, same number": {
+      "cards": 249,
+      "offer_cost": 9960.0,
+      "expected_value": -8655.291732,
+      "closers_reached": 3,
+      "value_kept": 734.434858,
+      "net_value": -9225.565142
+    }
+  },
+  "targeting_now": {
+    "Expected value rule": {
+      "cards": 289,
+      "offer_cost": 11560.0,
+      "expected_value": 10863.509418
+    },
+    "Highest risk, same number": {
+      "cards": 289,
+      "offer_cost": 11560.0,
+      "expected_value": -4561.270796
+    },
+    "Random, same number": {
+      "cards": 289,
+      "offer_cost": 11560.0,
+      "expected_value": -9538.703236
+    }
+  },
+  "validation": {
+    "everyday_precision": 1.0,
+    "everyday_recall": 0.995146,
+    "everyday_found": 205,
+    "false_flags": 0,
+    "decoys_flagged": 0,
+    "planted_eligible": 206,
+    "closers_falling": 0.384615,
+    "stayers_falling": 0.228178
+  }
+}
